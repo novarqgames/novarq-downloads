@@ -35,5 +35,20 @@
    "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
    "data": "27/12/2026"
   }
- ]
+ ],
+ "imagens": {
+  "destaque": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
+   "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
+  }
+ },
+ "loja": {
+  "versao": "1.2.0",
+  "codigo": 4,
+  "tam": 1710215,
+  "sha256": "eca92a6906fc8709e86cf15740d447c3be529c252075ac90481b8c7a349a9d76",
+  "fontes": [
+   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.2.0.apk"
+  ]
+ }
 }
