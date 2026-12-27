@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "jogos": [
+  {
+   "id": "oceanhunter",
+   "nome": "Ocean Hunter",
+   "desc": "Pesque, explore, evolua!",
+   "pacote": "com.oceanhunter.game",
+   "versao": "0.29.0",
+   "codigo": 30,
+   "tam": 916920687,
+   "sha256": "e90ae288f5afad6bf88b554cf9e56bcb2dba22f58971a39200023a13bf2076c8",
+   "fontes": [
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.29.0/OceanHunter.apk"
+   ],
+   "novidades": [
+    "Amigos, Grupo e barco com lugares",
+    "Partida ranqueada",
+    "Perfil com foto e cartões postais",
+    "Prêmios ao subir de nível",
+    "Tutorial com o seu Raimundo",
+    "Voz pelo microfone"
+   ]
+  },
+  {
+   "id": "elyndor",
+   "nome": "Elyndor",
+   "desc": "MMORPG de fantasia"
+  }
+ ],
+ "noticias": [
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.29.0 no ar",
+   "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
+   "data": "27/12/2026"
+  }
+ ]
+}
