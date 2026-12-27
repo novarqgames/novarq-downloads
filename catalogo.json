@@ -20,7 +20,8 @@
     "Prêmios ao subir de nível",
     "Tutorial com o seu Raimundo",
     "Voz pelo microfone"
-   ]
+   ],
+   "contaNaLoja": 32
   },
   {
    "id": "starbloom",
@@ -39,7 +40,8 @@
     "Reforme a mansão da vovó Aurora",
     "Franciele e Isaac com as cores que você escolher",
     "Loja, prêmio do dia e caixa de mensagens"
-   ]
+   ],
+   "certificado": "81f82a7b781a220fb0a72315581c3b426a1d14280b380701d827f95f17685dc9"
   },
   {
    "id": "elyndor",
@@ -68,26 +70,26 @@
   }
  ],
  "imagens": {
-  "destaque": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
-   "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
+  "capa-gorewave": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave.jpg",
+   "sha256": "8c6ed40f2eed06b87b99c480e025d9d062398ba8a3e0a9d36083bd1c97d273a6"
   },
   "capa-starbloom": {
    "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom.jpg",
    "sha256": "8486fea72f5175b693b4f14ba820b375d96fc8e5ceec07bb1dc930c237d6dfd0"
   },
-  "capa-gorewave": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave.jpg",
-   "sha256": "8c6ed40f2eed06b87b99c480e025d9d062398ba8a3e0a9d36083bd1c97d273a6"
+  "destaque": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
+   "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
   }
  },
  "loja": {
-  "versao": "1.3.0",
-  "codigo": 5,
+  "versao": "1.4.0",
+  "codigo": 6,
   "tam": 1714311,
-  "sha256": "878e05cc58038f0763859e99ce20a98aedf1c02b6387ed2b6f9deb10cda4dea6",
+  "sha256": "d6c9fc6266d891209aa26cce8256d14859c8aacb1adf896e5c5265fe4946b162",
   "fontes": [
-   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.3.0.apk"
+   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.4.0.apk"
   ]
  }
 }
