@@ -45,6 +45,11 @@
    "id": "elyndor",
    "nome": "Elyndor",
    "desc": "MMORPG de fantasia"
+  },
+  {
+   "id": "gorewave",
+   "nome": "Gorewave",
+   "desc": "Tiro contra zumbis"
   }
  ],
  "noticias": [
@@ -70,6 +75,10 @@
   "capa-starbloom": {
    "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom.jpg",
    "sha256": "8486fea72f5175b693b4f14ba820b375d96fc8e5ceec07bb1dc930c237d6dfd0"
+  },
+  "capa-gorewave": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave.jpg",
+   "sha256": "8c6ed40f2eed06b87b99c480e025d9d062398ba8a3e0a9d36083bd1c97d273a6"
   }
  },
  "loja": {
