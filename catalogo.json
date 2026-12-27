@@ -23,6 +23,25 @@
    ]
   },
   {
+   "id": "starbloom",
+   "nome": "Star Bloom",
+   "desc": "Match-3 e reforma da mansão",
+   "pacote": "com.novarq.starbloom",
+   "versao": "0.1.0",
+   "codigo": 1,
+   "tam": 61001234,
+   "sha256": "69baefae54aaf4368bccd8b8879526c9b04a8afc330bdca4c305e66527165588",
+   "fontes": [
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom/StarBloom-0.1.0.apk"
+   ],
+   "novidades": [
+    "120 fases de Match-3, com até 5 estrelas",
+    "Reforme a mansão da vovó Aurora",
+    "Franciele e Isaac com as cores que você escolher",
+    "Loja, prêmio do dia e caixa de mensagens"
+   ]
+  },
+  {
    "id": "elyndor",
    "nome": "Elyndor",
    "desc": "MMORPG de fantasia"
@@ -34,12 +53,23 @@
    "titulo": "Ocean Hunter 0.29.0 no ar",
    "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
    "data": "27/12/2026"
+  },
+  {
+   "jogo": "starbloom",
+   "titulo": "Star Bloom 0.1.0 chegou",
+   "texto": "Junte 3, ganhe estrelas e reforme a mansão da vovó Aurora.",
+   "data": "27/12/2026",
+   "imagem": "capa-starbloom"
   }
  ],
  "imagens": {
   "destaque": {
    "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
    "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
+  },
+  "capa-starbloom": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom.jpg",
+   "sha256": "8486fea72f5175b693b4f14ba820b375d96fc8e5ceec07bb1dc930c237d6dfd0"
   }
  },
  "loja": {
