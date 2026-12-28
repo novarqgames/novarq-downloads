@@ -6,22 +6,24 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.29.0",
-   "codigo": 30,
-   "tam": 916920687,
-   "sha256": "e90ae288f5afad6bf88b554cf9e56bcb2dba22f58971a39200023a13bf2076c8",
+   "versao": "0.31.0",
+   "codigo": 32,
+   "tam": 918685529,
+   "sha256": "f82f9bb59e8015c929e5f5b76f55f74f97092341feb1217333d5dc123e70452f",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.29.0/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.31.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Amigos, Grupo e barco com lugares",
-    "Partida ranqueada",
-    "Perfil com foto e cartões postais",
-    "Prêmios ao subir de nível",
-    "Tutorial com o seu Raimundo",
-    "Voz pelo microfone"
+    "A conta agora fica no launcher NOVARQ GAMES",
+    "Entre no launcher e o jogo abre já conectado",
+    "Trocou ou saiu da conta no launcher, troca no jogo também",
+    "Loja sempre com os preços e itens do momento",
+    "Loja nova: 3 dias com moeda, permanente com diamante",
+    "Ranking de pescadores e de Grupos",
+    "Emblema para o seu Grupo"
    ],
-   "contaNaLoja": 32
+   "contaNaLoja": 32,
+   "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
   },
   {
    "id": "starbloom",
@@ -58,9 +60,9 @@
  "noticias": [
   {
    "jogo": "oceanhunter",
-   "titulo": "Ocean Hunter 0.29.0 no ar",
-   "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
-   "data": "27/12/2026"
+   "titulo": "Ocean Hunter 0.31.0 no ar",
+   "texto": "A conta agora fica no launcher: entre aqui e o jogo abre já conectado. Trocou ou saiu da conta aqui, troca no jogo também.",
+   "data": "28/12/2026"
   },
   {
    "jogo": "starbloom",
@@ -75,6 +77,18 @@
    "texto": "Junte 3, ganhe estrelas e reforme a mansão da vovó Aurora.",
    "data": "27/12/2026",
    "imagem": "capa-starbloom"
+  },
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.30.0 no ar",
+   "texto": "Loja nova, ranking de pescadores e de Grupos, emblema para o seu Grupo e botão Reportar bug.",
+   "data": "27/12/2026"
+  },
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.29.0 no ar",
+   "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
+   "data": "27/12/2026"
   }
  ],
  "imagens": {
