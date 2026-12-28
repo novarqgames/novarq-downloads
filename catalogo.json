@@ -30,18 +30,18 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.1.0",
-   "codigo": 1,
-   "tam": 49669826,
-   "sha256": "7188eadb020a4a7d74d9a8f5d8e32aa32f5af35e0cde9569f7f87d2ee74eab88",
+   "versao": "0.2.0",
+   "codigo": 3,
+   "tam": 89082274,
+   "sha256": "f71a7f84a3e91fca0bc68c2c9d6f666e0839bdddabe9e569692ebd346590fe06",
    "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.1.0.apk"
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.2.0.apk"
    ],
    "novidades": [
-    "Primeira versão, para jogar offline",
-    "5 armas, 5 criaturas e hordas que ficam mais fortes",
-    "Tiro automático com a mira no inimigo (liga e desliga)",
-    "Botões na tela feitos para celular"
+    "Mapa novo: Cidade Perdida",
+    "Armas novas: AK-47, M4A1 e Desert Eagle",
+    "Faca de combate",
+    "Mãos e animações novas nas armas"
    ],
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
   },
@@ -73,6 +73,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave: mapa novo Cidade Perdida",
+   "texto": "Lute na Cidade Perdida com a AK-47, a M4A1, a Desert Eagle e a faca de combate.",
+   "data": "28/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "gorewave",
    "titulo": "GOREWAVE 0.1.0 chegou",
