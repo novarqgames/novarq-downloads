@@ -28,18 +28,19 @@
    "nome": "Star Bloom",
    "desc": "Puzzle e decoração",
    "pacote": "com.novarq.starbloom",
-   "versao": "0.1.0",
-   "codigo": 1,
-   "tam": 61001234,
-   "sha256": "69baefae54aaf4368bccd8b8879526c9b04a8afc330bdca4c305e66527165588",
+   "versao": "0.1.1",
+   "codigo": 2,
+   "tam": 63988426,
+   "sha256": "45ed4d5840feb633b79d4e44ea1fa1c66762f916c3a76a8897f1001210557573",
    "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom/StarBloom-0.1.0.apk"
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom/StarBloom-0.1.1.apk"
    ],
    "novidades": [
-    "120 fases de Match-3, com até 5 estrelas",
-    "Reforme a mansão da vovó Aurora",
-    "Franciele e Isaac com as cores que você escolher",
-    "Loja, prêmio do dia e caixa de mensagens"
+    "Cortinas, folhas e grama com as cores certas no celular",
+    "Os ícones das paredes e dos móveis mostram o desenho de cada opção",
+    "Moedas mais equilibradas no começo do jogo",
+    "O jogo não pede mais login",
+    "O seu progresso continua salvo"
    ],
    "certificado": "81f82a7b781a220fb0a72315581c3b426a1d14280b380701d827f95f17685dc9"
   },
@@ -60,6 +61,13 @@
    "titulo": "Ocean Hunter 0.29.0 no ar",
    "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
    "data": "27/12/2026"
+  },
+  {
+   "jogo": "starbloom",
+   "titulo": "Star Bloom 0.1.1 chegou",
+   "texto": "Cores e ícones corrigidos e moedas mais equilibradas.",
+   "data": "27/12/2026",
+   "imagem": "capa-starbloom"
   },
   {
    "jogo": "starbloom",
