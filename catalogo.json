@@ -135,12 +135,12 @@
   }
  },
  "loja": {
-  "versao": "1.4.0",
-  "codigo": 6,
-  "tam": 1714311,
-  "sha256": "d6c9fc6266d891209aa26cce8256d14859c8aacb1adf896e5c5265fe4946b162",
+  "versao": "1.5.0",
+  "codigo": 7,
+  "tam": 1718407,
+  "sha256": "6bb7a2458b3ef9252353479d3d7a27f56ee11ee8f9ce5344eaff02f20fdc6385",
   "fontes": [
-   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.4.0.apk"
+   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.5.0.apk"
   ]
  }
 }
