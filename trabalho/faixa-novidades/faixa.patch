@@ -1,0 +1,93 @@
+diff -ru a/assets/loja.css b/assets/loja.css
+--- a/assets/loja.css	2026-12-28 10:12:16.616483046 +0000
++++ b/assets/loja.css	2026-12-28 10:12:16.617770654 +0000
+@@ -31,6 +31,20 @@
+ .coluna{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+ .topo{display:flex;align-items:center;gap:10px;min-height:32px}
+ .topo svg{color:#ffc62b}
++.faixa{position:relative;border-radius:12px;overflow:hidden;border:1px solid #2f5fa8;background:#071226;touch-action:pan-y}
++.trilha{display:flex;transition:transform .55s cubic-bezier(.3,.7,.2,1)}
++.aviso{position:relative;flex:0 0 100%;min-width:0;height:212px;text-align:left;overflow:hidden}
++.aviso img{position:absolute;top:0;left:0;width:100%;height:150px;object-fit:cover;object-position:50% 45%}
++.aviso:after{content:"";position:absolute;top:90px;left:0;right:0;height:61px;background:linear-gradient(rgba(7,18,38,0),#071226)}
++.aviso div{position:absolute;z-index:1;left:14px;right:14px;bottom:12px}
++.aviso .selo{display:inline-block;margin-bottom:6px;padding:4px 9px;border-radius:5px;background:#ffc62b;color:#1a1200;font:700 14px/1 Condensada,sans-serif;letter-spacing:.6px;text-transform:uppercase}
++.aviso h3{font:700 23px/1.15 Condensada,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
++.aviso p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
++.pontos{position:absolute;z-index:1;top:12px;right:12px;display:flex;gap:6px;padding:6px 8px;border-radius:10px;background:rgba(4,12,28,.65)}
++.pontos i{width:7px;height:7px;border-radius:7px;background:#8a98b3;transition:width .3s}
++.pontos i.ligado{width:20px;background:#ffc62b}
++@media (min-width:700px){.aviso{height:170px}.aviso img{left:auto;right:0;width:310px;height:170px}.aviso:after{display:none}.aviso div{right:326px;bottom:44px}}
++@media (prefers-reduced-motion:reduce){.trilha,.pontos i{transition:none}}
+ .destaque{position:relative;height:270px;border-radius:12px;overflow:hidden;border:1px solid #1d3355}
+ .destaque>img.fundo{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+ .destaque:after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(rgba(3,10,24,0) 40%,#030a18 96%)}
+diff -ru a/assets/loja.js b/assets/loja.js
+--- a/assets/loja.js	2026-12-28 10:12:16.616456595 +0000
++++ b/assets/loja.js	2026-12-28 10:12:16.617743688 +0000
+@@ -45,6 +45,37 @@
+   function promocao(p) { return el('button', { classe: 'quadro promo', toca: () => abre(p.titulo, [el('p', {}, p.texto || ''), el('p', { classe: 'fraco' }, p.data || '')]) }, figura(p.imagem, capa(p.jogo)), el('div', {}, el('h3', {}, p.titulo), el('p', { classe: 'fraco' }, p.texto || ''))); }
+   const promocoes = () => (e.promocoes || []).length ? [topo('gem', 'PROMOÇÕES'), el('div', { classe: 'grade' }, ...e.promocoes.map(promocao))] : [];
+   function avisoDaLoja() { const l = e.loja; if (!l || l.fase === 'pronto' || l.fase === 'embreve' || (l.quieta && !['instalar', 'instalando'].includes(l.fase))) return ''; return el('section', { classe: 'quadro base' }, el('div', { classe: 'nome' }, el('h3', {}, 'Nova versão da loja'), el('p', { classe: 'fraco' }, l.quieta ? 'A versão ' + l.versao + ' já baixou e entra sozinha quando você sair do launcher.' : 'Versão ' + l.versao + '. A loja fecha para atualizar; depois é só abrir de novo.')), acao(l), l.erro ? el('p', { classe: 'erro' }, l.erro) : ''); }
++  /* A faixa do topo: a noticia mais nova de cada jogo, passando sozinha para o lado. O fim leva a uma copia da primeira, para rodar sempre no mesmo sentido.
++     O mesmo no fica na tela entre um estado e outro: um download em andamento nao reinicia a faixa nem solta o dedo. */
++  const TEMPO_FAIXA = 5000;
++  let faixaNo = null, faixaChave = '', relogio = 0;
++  function faixa() {
++    const vistos = new Set(), ns = (e.noticias || []).filter(n => !vistos.has(n.jogo) && vistos.add(n.jogo)).slice(0, 5);
++    if (!ns.length) { clearTimeout(relogio); faixaNo = null; faixaChave = ''; return ''; }
++    const chave = JSON.stringify([ns, e.imagens]); if (faixaNo && chave === faixaChave) return faixaNo;
++    faixaChave = chave;
++    const total = ns.length, slide = n => { const j = e.jogos.find(x => x.id === n.jogo); return el('button', { classe: 'aviso', toca: () => abre(n.titulo, [el('p', {}, n.texto), el('p', { classe: 'fraco' }, n.data || '')]) }, figura(n.imagem || 'capa-' + n.jogo, capa(n.jogo), { draggable: 'false' }), el('div', {}, el('span', { classe: 'selo' }, j ? j.nome : 'NOVARQ'), el('h3', {}, n.titulo), el('p', { classe: 'fraco' }, n.texto))); };
++    const slides = [...ns, ...(total > 1 ? [ns[0]] : [])].map(slide), trilha = el('div', { classe: 'trilha' }, ...slides), pontos = ns.map(() => el('i'));
++    const no = el('section', { classe: 'faixa', 'aria-label': 'Novidades em destaque' }, trilha, total > 1 ? el('div', { classe: 'pontos', 'aria-hidden': 'true' }, ...pontos) : '');
++    let i = 0, x0 = null, dx = 0, arrastou = false;
++    const poe = (anima, px) => { trilha.style.transition = anima ? '' : 'none'; trilha.style.transform = 'translateX(calc(' + -100 * i + '% + ' + (px || 0) + 'px))'; };
++    const salta = (para, px) => { i = para; poe(false, px); trilha.getBoundingClientRect(); };
++    const espera = () => { clearTimeout(relogio); if (total > 1) relogio = setTimeout(() => { if (no.isConnected && !document.hidden && !janela && x0 === null) anda(1); else espera(); }, TEMPO_FAIXA); };
++    function mostra() { poe(true); slides.forEach((s, k) => { if (k === i) { s.removeAttribute('aria-hidden'); s.removeAttribute('tabindex'); } else { s.setAttribute('aria-hidden', 'true'); s.setAttribute('tabindex', '-1'); } }); pontos.forEach((p, k) => { p.className = k === i % total ? 'ligado' : ''; }); espera(); }
++    function anda(n) { if (n > 0 && i === total) salta(0); i += n; mostra(); }
++    if (total > 1) {
++      no.addEventListener('pointerdown', ev => { if (!ev.isPrimary) return; x0 = ev.clientX; dx = 0; arrastou = false; });
++      no.addEventListener('pointermove', ev => {
++        if (x0 === null || !ev.isPrimary) return; dx = ev.clientX - x0;
++        if (!arrastou) { if (Math.abs(dx) < 10) return; arrastou = true; no.setPointerCapture(ev.pointerId); }
++        if (dx > 0 && i === 0) salta(total, dx); else if (dx < 0 && i === total) salta(0, dx); else poe(false, dx);
++      });
++      const solta = ev => { if (x0 === null || !ev.isPrimary) return; x0 = null; if (arrastou) anda(ev.type === 'pointerup' && Math.abs(dx) > 40 ? dx < 0 ? 1 : -1 : 0); };
++      no.addEventListener('pointerup', solta); no.addEventListener('pointercancel', solta);
++      no.addEventListener('click', ev => { if (arrastou) { arrastou = false; ev.stopPropagation(); ev.preventDefault(); } }, true);
++    }
++    mostra(); return faixaNo = no;
++  }
+   const lista = l => l.length ? el('div', { classe: 'grade' }, ...l.map(cartao)) : el('p', { classe: 'fraco' }, 'Nenhum jogo instalado ainda. Vá em Loja e toque em BAIXAR.');
+   const noticias = () => (e.noticias || []).length ? el('div', { classe: 'grade' }, ...e.noticias.map(noticia)) : el('p', { classe: 'fraco' }, 'Nenhuma novidade por enquanto.');
+ 
+@@ -75,7 +106,7 @@
+     return [topo('user', 'MINHA CONTA'), f];
+   }
+   const TELAS = {
+-    inicio: () => [avisoDaLoja(), destaque(), ...(e.jogos.length > 1 ? [topo('grid', 'OUTROS JOGOS'), lista(e.jogos.slice(1))] : []), ...promocoes(), topo('news', 'NOVIDADES'), noticias()],
++    inicio: () => [avisoDaLoja(), faixa(), destaque(), ...(e.jogos.length > 1 ? [topo('grid', 'OUTROS JOGOS'), lista(e.jogos.slice(1))] : []), ...promocoes(), topo('news', 'NOVIDADES'), noticias()],
+     loja: () => [topo('cart', 'LOJA'), lista(e.jogos), ...promocoes()],
+     biblioteca: () => [topo('grid', 'BIBLIOTECA'), lista(e.jogos.filter(j => j.instalado || !['fora', 'embreve'].includes(j.fase)))],
+     novidades: () => [topo('news', 'NOVIDADES'), noticias()], conta: contaTela
+@@ -97,10 +128,17 @@
+   }
+   function pedirPermissao() { abre('Falta uma permissão', [el('p', {}, 'Para a loja instalar os jogos, o Android pede a sua autorização uma vez.'), el('p', {}, 'Na próxima tela, ligue "Permitir desta fonte" e volte para a loja.')], botao('Abrir ajustes', '', eFecha(() => Nativo.permissao()))); }
+ 
++  /* Troca tudo na tela, menos a faixa quando ela ja esta la. */
++  function monta(partes) {
++    const col = tela.firstElementChild, k = partes.indexOf(faixaNo);
++    if (!faixaNo || k < 0 || !col || faixaNo.parentNode !== col) return tela.replaceChildren(el('div', { classe: 'coluna' }, ...partes));
++    for (const x of [...col.childNodes]) if (x !== faixaNo) x.remove();
++    faixaNo.before(...partes.slice(0, k).filter(Boolean)); faixaNo.after(...partes.slice(k + 1).filter(Boolean));
++  }
+   /* Quem esta digitando o login nao perde o que escreveu quando o estado muda. */
+   function desenha() {
+     if (aba === 'conta' && !e.conta && $('login')) { $('avisoConta').textContent = e.avisoConta || ''; $('botaoEntrar').disabled = !!e.entrando; $('botaoEntrar').textContent = nova ? e.entrando ? 'CRIANDO...' : 'CRIAR CONTA' : e.entrando ? 'ENTRANDO...' : 'ENTRAR'; }
+-    else { const y = tela.scrollTop; tela.replaceChildren(el('div', { classe: 'coluna' }, ...TELAS[aba]())); tela.scrollTop = y; }
++    else { const y = tela.scrollTop; monta(TELAS[aba]()); tela.scrollTop = y; }
+     for (const b of $('abas').children) if (b.dataset.aba === aba) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+     $('saldo').hidden = !e.conta; $('eu').hidden = !e.conta; $('entrarTopo').hidden = !!e.conta; if (e.conta) $('eu').replaceChildren(avatar(e.avatar)); if (e.conta) $('saldo').replaceChildren(icone('gem', 18), num(e.conta.diamantes));
+   }
