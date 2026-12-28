@@ -26,6 +26,26 @@
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
   },
   {
+   "id": "gorewave",
+   "nome": "Gorewave",
+   "desc": "Tiro contra zumbis",
+   "pacote": "com.novarq.gorewave",
+   "versao": "0.1.0",
+   "codigo": 1,
+   "tam": 49669826,
+   "sha256": "7188eadb020a4a7d74d9a8f5d8e32aa32f5af35e0cde9569f7f87d2ee74eab88",
+   "fontes": [
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.1.0.apk"
+   ],
+   "novidades": [
+    "Primeira versão, para jogar offline",
+    "5 armas, 5 criaturas e hordas que ficam mais fortes",
+    "Tiro automático com a mira no inimigo (liga e desliga)",
+    "Botões na tela feitos para celular"
+   ],
+   "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
+  },
+  {
    "id": "starbloom",
    "nome": "Star Bloom",
    "desc": "Puzzle e decoração",
@@ -50,26 +70,6 @@
    "id": "elyndor",
    "nome": "Elyndor",
    "desc": "MMORPG de fantasia"
-  },
-  {
-   "id": "gorewave",
-   "nome": "Gorewave",
-   "desc": "Tiro contra zumbis",
-   "pacote": "com.novarq.gorewave",
-   "versao": "0.1.0",
-   "codigo": 1,
-   "tam": 49669826,
-   "sha256": "7188eadb020a4a7d74d9a8f5d8e32aa32f5af35e0cde9569f7f87d2ee74eab88",
-   "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.1.0.apk"
-   ],
-   "novidades": [
-    "Primeira versão, para jogar offline",
-    "5 armas, 5 criaturas e hordas que ficam mais fortes",
-    "Tiro automático com a mira no inimigo (liga e desliga)",
-    "Botões na tela feitos para celular"
-   ],
-   "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
   }
  ],
  "noticias": [
