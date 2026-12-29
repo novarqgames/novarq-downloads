@@ -30,18 +30,21 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.2.0",
-   "codigo": 3,
-   "tam": 89082274,
-   "sha256": "f71a7f84a3e91fca0bc68c2c9d6f666e0839bdddabe9e569692ebd346590fe06",
+   "versao": "0.3.0",
+   "codigo": 4,
+   "tam": 93955242,
+   "sha256": "3a4387489da061bac63ce6d1b06cc001e29fb508b9326c52d32521f9cf9489ba",
    "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.2.0.apk"
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.3.0.apk"
    ],
    "novidades": [
-    "Mapa novo: Cidade Perdida",
-    "Armas novas: AK-47, M4A1 e Desert Eagle",
-    "Faca de combate",
-    "Mãos e animações novas nas armas"
+    "Visual novo da tela de jogo, com rosto que muda conforme a vida",
+    "Cidade com 5 zumbis novos e Kharon só com demônios",
+    "Medalhas de abate",
+    "Botão de tiro que puxa a mira, agachar e correr",
+    "Configurações novas em abas",
+    "Sons, menu e carregamento novos",
+    "Paredes, escadas e mato da Cidade corrigidos"
    ],
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
   },
@@ -73,6 +76,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.3.0: visual novo e mais inimigos",
+   "texto": "Tela de jogo nova com rostos e medalhas, menu novo, 5 zumbis na Cidade, demônios novos no Kharon, tiro que puxa a mira, Configurações em abas, sons novos e consertos no túnel.",
+   "data": "28/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave: mapa novo Cidade Perdida",
