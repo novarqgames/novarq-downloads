@@ -6,21 +6,20 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.31.0",
-   "codigo": 32,
-   "tam": 918685529,
-   "sha256": "f82f9bb59e8015c929e5f5b76f55f74f97092341feb1217333d5dc123e70452f",
+   "versao": "0.32.0",
+   "codigo": 33,
+   "tam": 918649856,
+   "sha256": "52cff2282ab2a2e6d5c8c3a81f608588859c36e479bdd092235b7e874d8034cf",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.31.0/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.32.0/OceanHunter.apk"
    ],
    "novidades": [
-    "A conta agora fica no launcher NOVARQ GAMES",
-    "Entre no launcher e o jogo abre já conectado",
-    "Trocou ou saiu da conta no launcher, troca no jogo também",
-    "Loja sempre com os preços e itens do momento",
-    "Loja nova: 3 dias com moeda, permanente com diamante",
-    "Ranking de pescadores e de Grupos",
-    "Emblema para o seu Grupo"
+    "Seu pet agora aparece para os outros jogadores",
+    "Todos os barcos levam amigos a bordo, e convidar ficou mais fácil",
+    "Membros do seu Grupo aparecem no mapa",
+    "A tela do Grupo mostra os Grupos que já existem, com pedido para entrar",
+    "Tela mais limpa: os ícones ficam no botão de 3 pontinhos",
+    "O boto e o golfinho de cada barco aparecem para todos"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
