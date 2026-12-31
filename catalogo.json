@@ -6,20 +6,19 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.32.0",
-   "codigo": 33,
-   "tam": 918649856,
-   "sha256": "52cff2282ab2a2e6d5c8c3a81f608588859c36e479bdd092235b7e874d8034cf",
+   "versao": "0.33.0",
+   "codigo": 34,
+   "tam": 923168766,
+   "sha256": "cb9caa3c400e0c6de59775c660b5f598ddc7a88febfc14d64182ccdf6390507d",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.32.0/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.33.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Seu pet agora aparece para todos os jogadores",
-    "Todos os barcos levam amigos a bordo, e convidar ficou mais fácil",
-    "Membros do seu Grupo aparecem no mapa",
-    "A tela do Grupo mostra os Grupos que já existem, com pedido para entrar",
-    "Tela mais limpa: os ícones ficam no botão de 3 pontinhos",
-    "Eventos, como o boto e o peixe lendário, aparecem para a sala toda"
+    "Visual novo no menu, na loja, no inventário e no carregamento",
+    "Janela nova de Modos de jogo: pesca livre e ranqueada",
+    "Eventos numa tela só, com o que está acontecendo agora em cada mapa",
+    "Loja com destaques, item do dia e kit do dia",
+    "Quando sair versão nova, o jogo leva você ao launcher"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
@@ -108,6 +107,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.33.0 no ar",
+   "texto": "Menu, loja, inventário e carregamento de cara nova. Escolha entre pesca livre e ranqueada, veja numa tela só os eventos de cada mapa e confira o item e o kit do dia na loja.",
+   "data": "31/12/2026",
+   "imagem": "noticia-oceanhunter"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.5.1: tela cheia e perfil",
