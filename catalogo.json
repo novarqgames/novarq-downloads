@@ -28,18 +28,17 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.5.1",
-   "codigo": 8,
-   "tam": 161815910,
-   "sha256": "cf778e63d077f3d1410bfe48493d93d61f99ce682fa530dd96983bb831c129c5",
+   "versao": "0.5.2",
+   "codigo": 9,
+   "tam": 174887962,
+   "sha256": "4dd71722936cd89ce6dfb57d2f145edf08300390940474b6051ca336a26be123",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.1/GOREWAVE-0.5.1.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.2/GOREWAVE-0.5.2.apk"
    ],
    "novidades": [
-    "Todas as páginas do menu enchem a tela em qualquer celular",
-    "Perfil do jogador: toque na sua foto para ver seus recordes e trocar o ícone",
-    "A caixa de munição abre com animação e som, e avisa quando falta dinheiro ou a munição está cheia",
-    "A vida volta sozinha depois de 7 segundos sem levar dano"
+    "Câmera em terceira pessoa: veja o seu personagem com a arma na mão",
+    "Troque pelo botão da câmera na partida ou em Configurações, aba Mira",
+    "A primeira pessoa continua sendo a padrão"
    ],
    "contaNaLoja": 7,
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
@@ -107,6 +106,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.5.2: terceira pessoa",
+   "texto": "Agora dá para ver o seu personagem com a arma na mão. Troque pelo botão da câmera na partida ou em Configurações, aba Mira. A primeira pessoa continua sendo a padrão.",
+   "data": "31/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "oceanhunter",
    "titulo": "Ocean Hunter 0.33.0 no ar",
