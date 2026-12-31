@@ -29,21 +29,18 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.5.0",
-   "codigo": 7,
-   "tam": 159034978,
-   "sha256": "76bf0dae626d780aa2441c5111fe82981b5cad64378464a297e3beb3a5fc0ccc",
+   "versao": "0.5.1",
+   "codigo": 8,
+   "tam": 161815910,
+   "sha256": "cf778e63d077f3d1410bfe48493d93d61f99ce682fa530dd96983bb831c129c5",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.0/GOREWAVE-0.5.0.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.1/GOREWAVE-0.5.1.apk"
    ],
    "novidades": [
-    "Mapa novo: Inferno",
-    "10 patentes para subir jogando",
-    "Clã: crie o seu ou peça para entrar em um",
-    "Moedas, compras e nível ficam salvos na conta do launcher",
-    "Menu, loja, inventário e carregamento novos",
-    "Personagens com a arma na mão e mini mapa novo",
-    "As espingardas Quebra-Crânio e Ossuário matam zumbi comum com um tiro"
+    "Todas as páginas do menu enchem a tela em qualquer celular",
+    "Perfil do jogador: toque na sua foto para ver seus recordes e trocar o ícone",
+    "A caixa de munição abre com animação e som, e avisa quando falta dinheiro ou a munição está cheia",
+    "A vida volta sozinha depois de 7 segundos sem levar dano"
    ],
    "contaNaLoja": 7,
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
@@ -111,6 +108,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.5.1: tela cheia e perfil",
+   "texto": "O menu agora enche a tela em qualquer celular. Toque na sua foto para ver seus recordes e trocar o ícone. A caixa de munição abre com animação, e a vida volta sozinha depois de 7 segundos sem levar dano.",
+   "data": "31/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.5.0: Inferno e clã",
