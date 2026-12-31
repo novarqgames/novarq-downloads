@@ -6,19 +6,19 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.34.0",
-   "codigo": 35,
-   "tam": 925119062,
-   "sha256": "1240575349dc3dc2030726b994308119153a05eac2d29633e6fc9b739f9613c4",
+   "versao": "0.35.0",
+   "codigo": 36,
+   "tam": 1018659485,
+   "sha256": "b454603a6fa600c21e35b6db7fa83c14669e86d8f008fd7670e3538069f6a449",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.34.0/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.35.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Aquário: guarde o peixe, dê comida e venda por até 3 vezes mais",
-    "Dois peixes adultos da mesma espécie podem ter filhote",
-    "Álbum com os 89 peixes, separados por mapa",
-    "Diamantes guardados com segurança na sua conta",
-    "Trocar a senha pelas Configurações"
+    "Mapa novo: Gansbaai, na África do Sul",
+    "20 peixes no mapa novo, com o tubarão-branco",
+    "Três lugares secretos para achar",
+    "Álbum com 108 peixes",
+    "Sexta sala no Jogar Online"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
@@ -108,6 +108,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.35.0 no ar",
+   "texto": "Mapa novo: Gansbaai, na África do Sul. São 20 peixes, com o tubarão-branco, e três lugares secretos para achar. O álbum agora tem 108 peixes, e o Jogar Online ganhou a sexta sala.",
+   "data": "31/12/2026",
+   "imagem": "noticia-oceanhunter"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.6.0: execução com a faca",
