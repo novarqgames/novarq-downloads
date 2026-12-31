@@ -177,51 +177,51 @@
  ],
  "imagens": {
   "capa-gorewave": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave.jpg",
    "sha256": "b64fcc5b3ab4371cdc81c91cf555e6fab0aeae1a8113fbeedf3fa46cf88690a6"
   },
   "capa-starbloom": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom.jpg",
    "sha256": "086efd6d1b0786a655ef691d4787b8d44e1543052c8c4f8352e47ed2bea850ae"
   },
   "destaque": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque-idade2.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
    "sha256": "b63f5aab5529699bdefc569aaf9ed37d171525209a8778c7aaad0b154d49cd3d"
   },
   "capa-racerift": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-racerift-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-racerift.jpg",
    "sha256": "0725c9a07a83aefcdd05d5559fac975e694fca9eebe6941707f9c3156ea71c14"
   },
   "capa-rivetrace": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-rivetrace-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-rivetrace.jpg",
    "sha256": "3af8e7c6c700b52ed1f37931795a3e20cd09c516ffdfdfab6fbdb1dea93637e1"
   },
   "capa-veltrix": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-veltrix-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-veltrix.jpg",
    "sha256": "5f1644a26878cc9e044a1d5f39417f7c4644c6fdd3188515cf9e0a74ada6aea4"
   },
   "capa-roadhaul": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-roadhaul-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-roadhaul.jpg",
    "sha256": "c71ae45bfb06338f50afc3be04e5a9a7a007d2f2de95c4a3192dbdebfb3c35ff"
   },
   "capa-krypterra": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-krypterra-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-krypterra.jpg",
    "sha256": "9cd600df7ba4671b9033ac969a3425599705f0422238f86df4554a533299d597"
   },
   "capa-starlegacy": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starlegacy-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starlegacy.jpg",
    "sha256": "25455fd7a9de3d13dc4a72e99ccd739de5a0250bf75cceb8a7b57fd98d3efb4f"
   },
   "capa-starbloom-invasion": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-invasion-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-invasion.jpg",
    "sha256": "f722be7f63e9f21a0a433cd3ba17d2055a3c591e6713536e6c5e98f903a3e974"
   },
   "capa-oceanhunter": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-oceanhunter-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-oceanhunter.jpg",
    "sha256": "9084374e8e7fd42aef62d9e6a22aed94652cbf2465206c79885aaa9404223742"
   },
   "capa-elyndor": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-elyndor-idade1.jpg",
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-elyndor.jpg",
    "sha256": "452a554d58da5eed6b5f65e633e3058a6974b513e323b28bc029733706cb8301"
   },
   "noticia-oceanhunter": {
@@ -230,12 +230,12 @@
   }
  },
  "loja": {
-  "versao": "1.5.0",
-  "codigo": 7,
+  "versao": "1.5.1",
+  "codigo": 8,
   "tam": 1718407,
-  "sha256": "6bb7a2458b3ef9252353479d3d7a27f56ee11ee8f9ce5344eaff02f20fdc6385",
+  "sha256": "6bd584efaf85b078107320d8ce549510a981a91f36446b99b3e76a5728ba062c",
   "fontes": [
-   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.5.0.apk"
+   "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/loja/NOVARQ-GAMES-1.5.1.apk"
   ]
  }
 }
