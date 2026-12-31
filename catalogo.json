@@ -28,17 +28,19 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.5.2",
-   "codigo": 9,
-   "tam": 174887962,
-   "sha256": "4dd71722936cd89ce6dfb57d2f145edf08300390940474b6051ca336a26be123",
+   "versao": "0.6.0",
+   "codigo": 10,
+   "tam": 182872642,
+   "sha256": "d9c7248266506cfe41d3f211623bb2f770743396c8328c3f503c8a078bbc103d",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.2/GOREWAVE-0.5.2.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.6.0/GOREWAVE-0.6.0.apk"
    ],
    "novidades": [
-    "Câmera em terceira pessoa: veja o seu personagem com a arma na mão",
-    "Troque pelo botão da câmera na partida ou em Configurações, aba Mira",
-    "A primeira pessoa continua sendo a padrão"
+    "Tiro na cabeça que mata faz a cabeça explodir",
+    "Execução com a faca: deixe o inimigo tonto e arranque a cabeça dele",
+    "Loja com dois preços, que abre em breve: moedas por alguns dias, diamantes para sempre",
+    "Cartinha, bônus diário e Pacote Inicial",
+    "Trocar a senha da conta em Configurações"
    ],
    "contaNaLoja": 7,
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
@@ -106,6 +108,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.6.0: execução com a faca",
+   "texto": "Tiro na cabeça que mata faz a cabeça explodir. Com a faca, deixe o inimigo tonto e finalize. Tem também cartinha, bônus diário e troca de senha. A loja nova, com moedas e diamantes, abre em breve.",
+   "data": "31/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "oceanhunter",
    "titulo": "Ocean Hunter 0.34.0 no ar",
