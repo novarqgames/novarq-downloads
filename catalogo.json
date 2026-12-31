@@ -29,21 +29,22 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.4.0",
-   "codigo": 6,
-   "tam": 129556034,
-   "sha256": "00573652a9bb6974af60457e7def057e9b06c966b5e46fd2a532eae9d1762856",
+   "versao": "0.5.0",
+   "codigo": 7,
+   "tam": 159034978,
+   "sha256": "76bf0dae626d780aa2441c5111fe82981b5cad64378464a297e3beb3a5fc0ccc",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.4.0/GOREWAVE-0.4.0.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/gorewave-0.5.0/GOREWAVE-0.5.0.apk"
    ],
    "novidades": [
-    "Loja e inventário no menu, com moedas ganhas jogando",
-    "Monte 5 bolsas com arma principal, pistola e corpo a corpo, e escolha uma ao entrar na partida",
-    "16 armas de terror novas e 5 armas refeitas",
-    "4 personagens, cada um com um visual extra",
-    "Novo monstro na cidade: o Coração Voador",
-    "As armas não são mais vendidas dentro da partida. A munição continua"
+    "Mapa novo: Inferno",
+    "10 patentes para subir jogando",
+    "Clã: crie o seu ou peça para entrar em um",
+    "O jogo usa a mesma conta do launcher",
+    "Menu, loja e inventário novos",
+    "Espingardas mais fortes"
    ],
+   "contaNaLoja": 7,
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
   },
   {
