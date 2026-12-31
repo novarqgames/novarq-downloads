@@ -73,6 +73,41 @@
    "id": "elyndor",
    "nome": "Elyndor",
    "desc": "MMORPG de fantasia"
+  },
+  {
+   "id": "racerift",
+   "nome": "Racerift",
+   "desc": "Quatro universos, uma só corrida"
+  },
+  {
+   "id": "rivetrace",
+   "nome": "Rivetrace",
+   "desc": "Dirija, explore e conquiste a cidade"
+  },
+  {
+   "id": "veltrix",
+   "nome": "Veltrix Off-Road Adventure",
+   "desc": "Aventura 4x4 em mundo aberto"
+  },
+  {
+   "id": "roadhaul",
+   "nome": "Roadhaul Truck Simulator",
+   "desc": "Caminhão pelas estradas do Brasil"
+  },
+  {
+   "id": "krypterra",
+   "nome": "Krypterra Survival Evolved",
+   "desc": "Sobreviva no mundo dos dinossauros"
+  },
+  {
+   "id": "starlegacy",
+   "nome": "Star Legacy",
+   "desc": "Aventura espacial entre planetas"
+  },
+  {
+   "id": "starbloom-invasion",
+   "nome": "Star Bloom Alien Invasion",
+   "desc": "Defenda a Terra com as frutas"
   }
  ],
  "noticias": [
@@ -142,6 +177,34 @@
   "destaque": {
    "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
    "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
+  },
+  "capa-racerift": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-racerift.jpg",
+   "sha256": "a5f133fe266bcaf165e5ac0b9ffe36718714f60b647af1f97eacef25cca09ae2"
+  },
+  "capa-rivetrace": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-rivetrace.jpg",
+   "sha256": "f4bad573b9dd6e798497964684cc9f5342c319d9c79145869cedfa6c0621f01c"
+  },
+  "capa-veltrix": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-veltrix.jpg",
+   "sha256": "525994f870c4fc728dd616ed4e27967d489b91d0620596fd601f556e20712524"
+  },
+  "capa-roadhaul": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-roadhaul.jpg",
+   "sha256": "1e81d9276042b9fae9b8fb378e9065db72e994b6d51203ef0c96b8b43518f01d"
+  },
+  "capa-krypterra": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-krypterra.jpg",
+   "sha256": "cdba245ebdb61e208ba001ae2f6231e951c69071823f329c492b7c8f9b986c40"
+  },
+  "capa-starlegacy": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starlegacy.jpg",
+   "sha256": "b51accb2582b1f8d8386877b5b6c398ba0faf4b6747aa0655ec49d2c7dc439af"
+  },
+  "capa-starbloom-invasion": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-invasion.jpg",
+   "sha256": "ec1fa69664812ec7688e9ccc43ce9f0cb5f16f7f0e5217c54d6cf9503c0f5b85"
   }
  },
  "loja": {
