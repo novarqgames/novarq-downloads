@@ -6,19 +6,19 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.33.0",
-   "codigo": 34,
-   "tam": 923168766,
-   "sha256": "cb9caa3c400e0c6de59775c660b5f598ddc7a88febfc14d64182ccdf6390507d",
+   "versao": "0.34.0",
+   "codigo": 35,
+   "tam": 925119062,
+   "sha256": "1240575349dc3dc2030726b994308119153a05eac2d29633e6fc9b739f9613c4",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.33.0/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.34.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Visual novo no menu, na loja, no inventário e no carregamento",
-    "Janela nova de Modos de jogo: pesca livre e ranqueada",
-    "Eventos numa tela só, com o que está acontecendo agora em cada mapa",
-    "Loja com destaques, item do dia e kit do dia",
-    "Quando sair versão nova, o jogo leva você ao launcher"
+    "Aquário: guarde o peixe, dê comida e venda por até 3 vezes mais",
+    "Dois peixes adultos da mesma espécie podem ter filhote",
+    "Álbum com os 89 peixes, separados por mapa",
+    "Diamantes guardados com segurança na sua conta",
+    "Trocar a senha pelas Configurações"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
@@ -106,6 +106,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.34.0 no ar",
+   "texto": "Chegou o aquário: guarde o peixe, dê comida e venda por até 3 vezes mais. Dois adultos da mesma espécie podem ter filhote. O álbum mostra os 89 peixes por mapa, e dá para trocar a senha nas Configurações.",
+   "data": "31/12/2026",
+   "imagem": "noticia-oceanhunter"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.5.2: terceira pessoa",
