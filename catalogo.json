@@ -14,12 +14,12 @@
     "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.32.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Seu pet agora aparece para os outros jogadores",
+    "Seu pet agora aparece para todos os jogadores",
     "Todos os barcos levam amigos a bordo, e convidar ficou mais fácil",
     "Membros do seu Grupo aparecem no mapa",
     "A tela do Grupo mostra os Grupos que já existem, com pedido para entrar",
     "Tela mais limpa: os ícones ficam no botão de 3 pontinhos",
-    "O boto e o golfinho de cada barco aparecem para todos"
+    "Eventos, como o boto e o peixe lendário, aparecem para a sala toda"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
@@ -40,9 +40,10 @@
     "Mapa novo: Inferno",
     "10 patentes para subir jogando",
     "Clã: crie o seu ou peça para entrar em um",
-    "O jogo usa a mesma conta do launcher",
-    "Menu, loja e inventário novos",
-    "Espingardas mais fortes"
+    "Moedas, compras e nível ficam salvos na conta do launcher",
+    "Menu, loja, inventário e carregamento novos",
+    "Personagens com a arma na mão e mini mapa novo",
+    "As espingardas Quebra-Crânio e Ossuário matam zumbi comum com um tiro"
    ],
    "contaNaLoja": 7,
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
@@ -110,6 +111,27 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.5.0: Inferno e clã",
+   "texto": "Lute no mapa novo do Inferno, suba pelas 10 patentes e crie o seu clã. Suas moedas e seu nível agora ficam salvos na conta do launcher. Menu, loja, inventário e mini mapa novos.",
+   "data": "31/12/2026",
+   "imagem": "capa-gorewave"
+  },
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.32.0 no ar",
+   "texto": "Todos veem o seu pet, e todos os barcos levam amigos. Ficou mais fácil convidar, achar seu Grupo no mapa e entrar em um Grupo. Os eventos agora aparecem para a sala toda.",
+   "data": "31/12/2026",
+   "imagem": "noticia-oceanhunter"
+  },
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.4.0: loja, inventário e armas novas",
+   "texto": "Ganhe moedas jogando, compre na loja e monte 5 bolsas de armas. Chegaram 16 armas de terror, 4 personagens e um monstro novo na cidade, o Coração Voador.",
+   "data": "31/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.3.1: demônios na cidade",
