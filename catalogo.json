@@ -112,6 +112,13 @@
  ],
  "noticias": [
   {
+   "jogo": "oceanhunter",
+   "titulo": "Agora com idade sugerida",
+   "texto": "Cada jogo mostra, no canto da capa, a idade sugerida pela NOVARQ GAMES. Não é a classificação oficial do Ministério da Justiça.",
+   "data": "30/12/2026",
+   "imagem": "noticia-oceanhunter"
+  },
+  {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.3.0: visual novo e mais inimigos",
    "texto": "Tela de jogo nova com rostos e medalhas, menu novo, 5 zumbis na Cidade, demônios novos no Kharon, tiro que puxa a mira, Configurações em abas, sons novos e consertos no túnel.",
@@ -136,7 +143,8 @@
    "jogo": "oceanhunter",
    "titulo": "Ocean Hunter 0.31.0 no ar",
    "texto": "A conta agora fica no launcher: entre aqui e o jogo abre já conectado. Trocou ou saiu da conta aqui, troca no jogo também.",
-   "data": "28/12/2026"
+   "data": "28/12/2026",
+   "imagem": "noticia-oceanhunter"
   },
   {
    "jogo": "starbloom",
@@ -156,55 +164,69 @@
    "jogo": "oceanhunter",
    "titulo": "Ocean Hunter 0.30.0 no ar",
    "texto": "Loja nova, ranking de pescadores e de Grupos, emblema para o seu Grupo e botão Reportar bug.",
-   "data": "27/12/2026"
+   "data": "27/12/2026",
+   "imagem": "noticia-oceanhunter"
   },
   {
    "jogo": "oceanhunter",
    "titulo": "Ocean Hunter 0.29.0 no ar",
    "texto": "Amigos, Grupo, partida ranqueada, perfil com foto, prêmios por nível e voz pelo microfone.",
-   "data": "27/12/2026"
+   "data": "27/12/2026",
+   "imagem": "noticia-oceanhunter"
   }
  ],
  "imagens": {
   "capa-gorewave": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave.jpg",
-   "sha256": "8c6ed40f2eed06b87b99c480e025d9d062398ba8a3e0a9d36083bd1c97d273a6"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-gorewave-idade1.jpg",
+   "sha256": "b64fcc5b3ab4371cdc81c91cf555e6fab0aeae1a8113fbeedf3fa46cf88690a6"
   },
   "capa-starbloom": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom.jpg",
-   "sha256": "8486fea72f5175b693b4f14ba820b375d96fc8e5ceec07bb1dc930c237d6dfd0"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-idade1.jpg",
+   "sha256": "086efd6d1b0786a655ef691d4787b8d44e1543052c8c4f8352e47ed2bea850ae"
   },
   "destaque": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque.jpg",
-   "sha256": "2b594d5dcfff40ab97880de91e8a3c112ed7698fc1a7c8b86482b1da755e7774"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/destaque-idade1.jpg",
+   "sha256": "e697b4a7b90c4540cb3e82b799446e8488764538df0630f75b427f65e7d73e0a"
   },
   "capa-racerift": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-racerift.jpg",
-   "sha256": "a5f133fe266bcaf165e5ac0b9ffe36718714f60b647af1f97eacef25cca09ae2"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-racerift-idade1.jpg",
+   "sha256": "0725c9a07a83aefcdd05d5559fac975e694fca9eebe6941707f9c3156ea71c14"
   },
   "capa-rivetrace": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-rivetrace.jpg",
-   "sha256": "f4bad573b9dd6e798497964684cc9f5342c319d9c79145869cedfa6c0621f01c"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-rivetrace-idade1.jpg",
+   "sha256": "3af8e7c6c700b52ed1f37931795a3e20cd09c516ffdfdfab6fbdb1dea93637e1"
   },
   "capa-veltrix": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-veltrix.jpg",
-   "sha256": "525994f870c4fc728dd616ed4e27967d489b91d0620596fd601f556e20712524"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-veltrix-idade1.jpg",
+   "sha256": "5f1644a26878cc9e044a1d5f39417f7c4644c6fdd3188515cf9e0a74ada6aea4"
   },
   "capa-roadhaul": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-roadhaul.jpg",
-   "sha256": "1e81d9276042b9fae9b8fb378e9065db72e994b6d51203ef0c96b8b43518f01d"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-roadhaul-idade1.jpg",
+   "sha256": "c71ae45bfb06338f50afc3be04e5a9a7a007d2f2de95c4a3192dbdebfb3c35ff"
   },
   "capa-krypterra": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-krypterra.jpg",
-   "sha256": "cdba245ebdb61e208ba001ae2f6231e951c69071823f329c492b7c8f9b986c40"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-krypterra-idade1.jpg",
+   "sha256": "9cd600df7ba4671b9033ac969a3425599705f0422238f86df4554a533299d597"
   },
   "capa-starlegacy": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starlegacy.jpg",
-   "sha256": "b51accb2582b1f8d8386877b5b6c398ba0faf4b6747aa0655ec49d2c7dc439af"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starlegacy-idade1.jpg",
+   "sha256": "25455fd7a9de3d13dc4a72e99ccd739de5a0250bf75cceb8a7b57fd98d3efb4f"
   },
   "capa-starbloom-invasion": {
-   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-invasion.jpg",
-   "sha256": "ec1fa69664812ec7688e9ccc43ce9f0cb5f16f7f0e5217c54d6cf9503c0f5b85"
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-starbloom-invasion-idade1.jpg",
+   "sha256": "f722be7f63e9f21a0a433cd3ba17d2055a3c591e6713536e6c5e98f903a3e974"
+  },
+  "capa-oceanhunter": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-oceanhunter-idade1.jpg",
+   "sha256": "9084374e8e7fd42aef62d9e6a22aed94652cbf2465206c79885aaa9404223742"
+  },
+  "capa-elyndor": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/capa-elyndor-idade1.jpg",
+   "sha256": "452a554d58da5eed6b5f65e633e3058a6974b513e323b28bc029733706cb8301"
+  },
+  "noticia-oceanhunter": {
+   "url": "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/imagens/noticia-oceanhunter.jpg",
+   "sha256": "cbc92d90d9ded667dbdfa7445ae3db573542e799286f9aefa60063dc4622c7ea"
   }
  },
  "loja": {
