@@ -30,21 +30,18 @@
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
    "pacote": "com.novarq.gorewave",
-   "versao": "0.3.0",
-   "codigo": 4,
-   "tam": 93955242,
-   "sha256": "3a4387489da061bac63ce6d1b06cc001e29fb508b9326c52d32521f9cf9489ba",
+   "versao": "0.3.1",
+   "codigo": 5,
+   "tam": 93966294,
+   "sha256": "599ec2da51a180bf28d7aa36f7267a1413e48a875812b4e65a31528d8a93c973",
    "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.3.0.apk"
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/gorewave/Gorewave-0.3.1.apk"
    ],
    "novidades": [
-    "Visual novo da tela de jogo, com rosto que muda conforme a vida",
-    "Cidade com 5 zumbis novos e Kharon só com demônios",
-    "Medalhas de abate",
-    "Botão de tiro que puxa a mira, agachar e correr",
-    "Configurações novas em abas",
-    "Sons, menu e carregamento novos",
-    "Paredes, escadas e mato da Cidade corrigidos"
+    "Corrigido o travamento ao sair da partida ou trocar de mapa",
+    "Na cidade, os demônios chegam pelo portal a partir da rodada 7, junto com os zumbis",
+    "Zumbis não ficam mais brancos perto das luzes nem ao levar tiro",
+    "Sons carregados antes da partida, para o jogo não engasgar"
    ],
    "certificado": "b218a96c57183e86e8eb2529c353bfa9ea996c6d7cce90bebc25dbf71fa19666"
   },
@@ -111,6 +108,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "gorewave",
+   "titulo": "Gorewave 0.3.1: demônios na cidade",
+   "texto": "A partir da rodada 7, os demônios chegam pelo portal na Cidade Perdida. Corrigimos o travamento ao sair da partida e os zumbis que ficavam brancos.",
+   "data": "30/12/2026",
+   "imagem": "capa-gorewave"
+  },
   {
    "jogo": "oceanhunter",
    "titulo": "Agora com idade sugerida",
