@@ -27,19 +27,17 @@
    "nome": "Star Bloom Alien Invasion",
    "desc": "Defenda a Terra com as frutas",
    "pacote": "com.novarq.starbloominvasion",
-   "versao": "0.7.0",
-   "codigo": 8,
-   "tam": 201155904,
-   "sha256": "f6e4cb3f22779617c685e2c528251979a146b3172ddacf76de9982e8b14e4a55",
+   "versao": "0.8.0",
+   "codigo": 9,
+   "tam": 230892688,
+   "sha256": "e4ba5b812a250dd7ac0d0780a491ca3f7e67f7a3959321631723a3bf95aad711",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/starbloom-invasion-0.7.0/STARBLOOM-INVASION-0.7.0.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/starbloom-invasion-0.8.0/STARBLOOM-INVASION-0.8.0.apk"
    ],
    "novidades": [
-    "Verme gigante",
-    "Helicóptero de combate",
-    "Chegaram a Fera e o Brutamontes",
-    "4 pets",
-    "Dois mapas novos: Ilha e Casa Gigante"
+    "Viagem de nave entre os planetas",
+    "Novo Planeta de Cristais",
+    "Paraquedas ao pular do helicóptero"
    ],
    "contaNaLoja": 7,
    "certificado": "fd76175f9adfe7ef47388477cfd93f4ea9d4a53ab102547ff8c655d6855a5aee"
@@ -124,6 +122,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "starbloom-invasion",
+   "titulo": "Alien Invasion 0.8.0 no ar",
+   "texto": "Chegou a 0.8.0: viagem de nave entre os planetas, o novo Planeta de Cristais e paraquedas ao pular do helicóptero.",
+   "data": "01/01/2027",
+   "imagem": "capa-starbloom-invasion"
+  },
   {
    "jogo": "starbloom-invasion",
    "titulo": "Alien Invasion 0.7.0 no ar",
