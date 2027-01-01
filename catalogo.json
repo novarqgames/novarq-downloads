@@ -23,6 +23,27 @@
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
   },
   {
+   "id": "starbloom-invasion",
+   "nome": "Star Bloom Alien Invasion",
+   "desc": "Defenda a Terra com as frutas",
+   "pacote": "com.novarq.starbloominvasion",
+   "versao": "0.4.1",
+   "codigo": 5,
+   "tam": 96362403,
+   "sha256": "5676d32ee0fe8d695b34a10ad7adb7a5a65f82c647df8deaf3931cdbe30152d4",
+   "fontes": [
+    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom-invasion/STARBLOOM-INVASION-0.4.1.apk"
+   ],
+   "novidades": [
+    "Operação Colheita: missões em mundo aberto com 3 frutas companheiras",
+    "Partida de meia hora, com fuga de helicóptero",
+    "Quem cai se arrasta e pode ser levantado pela equipe",
+    "Loja com 9 armas, compradas com as moedas da partida",
+    "Opção de tiro automático"
+   ],
+   "certificado": "fd76175f9adfe7ef47388477cfd93f4ea9d4a53ab102547ff8c655d6855a5aee"
+  },
+  {
    "id": "gorewave",
    "nome": "Gorewave",
    "desc": "Tiro contra zumbis",
@@ -99,27 +120,6 @@
    "id": "starlegacy",
    "nome": "Star Legacy",
    "desc": "Aventura espacial entre planetas"
-  },
-  {
-   "id": "starbloom-invasion",
-   "nome": "Star Bloom Alien Invasion",
-   "desc": "Defenda a Terra com as frutas",
-   "pacote": "com.novarq.starbloominvasion",
-   "versao": "0.4.1",
-   "codigo": 5,
-   "tam": 96362403,
-   "sha256": "5676d32ee0fe8d695b34a10ad7adb7a5a65f82c647df8deaf3931cdbe30152d4",
-   "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom-invasion/STARBLOOM-INVASION-0.4.1.apk"
-   ],
-   "novidades": [
-    "Operação Colheita: missões em mundo aberto com 3 frutas companheiras",
-    "Partida de meia hora, com fuga de helicóptero",
-    "Quem cai se arrasta e pode ser levantado pela equipe",
-    "Loja com 9 armas, compradas com as moedas da partida",
-    "Opção de tiro automático"
-   ],
-   "certificado": "fd76175f9adfe7ef47388477cfd93f4ea9d4a53ab102547ff8c655d6855a5aee"
   }
  ],
  "noticias": [
