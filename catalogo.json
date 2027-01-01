@@ -27,21 +27,21 @@
    "nome": "Star Bloom Alien Invasion",
    "desc": "Defenda a Terra com as frutas",
    "pacote": "com.novarq.starbloominvasion",
-   "versao": "0.6.0",
-   "codigo": 7,
-   "tam": 138293943,
-   "sha256": "40aab51ce0cebf91f147b87fbe277aacd58d4abbb308c66856175e45c81b3051",
+   "versao": "0.7.0",
+   "codigo": 8,
+   "tam": 201155904,
+   "sha256": "f6e4cb3f22779617c685e2c528251979a146b3172ddacf76de9982e8b14e4a55",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/starbloom-invasion-0.6.0/STARBLOOM-INVASION-0.6.0.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/starbloom-invasion-0.7.0/STARBLOOM-INVASION-0.7.0.apk"
    ],
    "novidades": [
-    "Menu, loja e inventário novos",
-    "Pepino, a fruta médica",
-    "10 trajes para as frutas",
-    "9 armas e 5 espaços de arma",
-    "O dia vira noite durante a partida",
-    "17 patentes para subir"
+    "Chefe novo: o verme gigante",
+    "Helicóptero de combate",
+    "Inimigos novos: Fera e Brutamontes",
+    "4 pets",
+    "Dois mapas novos: Ilha e Casa Gigante"
    ],
+   "contaNaLoja": 7,
    "certificado": "fd76175f9adfe7ef47388477cfd93f4ea9d4a53ab102547ff8c655d6855a5aee"
   },
   {
@@ -124,6 +124,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "starbloom-invasion",
+   "titulo": "Alien Invasion 0.7.0 no ar",
+   "texto": "Chegou a 0.7.0: verme gigante, helicóptero de combate, Fera e Brutamontes, 4 pets e dois mapas novos, Ilha e Casa Gigante.",
+   "data": "01/01/2027",
+   "imagem": "capa-starbloom-invasion"
+  },
   {
    "jogo": "starbloom-invasion",
    "titulo": "Alien Invasion 0.6.0 no ar",
