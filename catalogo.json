@@ -27,19 +27,20 @@
    "nome": "Star Bloom Alien Invasion",
    "desc": "Defenda a Terra com as frutas",
    "pacote": "com.novarq.starbloominvasion",
-   "versao": "0.4.1",
-   "codigo": 5,
-   "tam": 96362403,
-   "sha256": "5676d32ee0fe8d695b34a10ad7adb7a5a65f82c647df8deaf3931cdbe30152d4",
+   "versao": "0.6.0",
+   "codigo": 7,
+   "tam": 138293943,
+   "sha256": "40aab51ce0cebf91f147b87fbe277aacd58d4abbb308c66856175e45c81b3051",
    "fontes": [
-    "https://raw.githubusercontent.com/novarqgames/novarq-downloads/main/starbloom-invasion/STARBLOOM-INVASION-0.4.1.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/starbloom-invasion-0.6.0/STARBLOOM-INVASION-0.6.0.apk"
    ],
    "novidades": [
-    "Operação Colheita: missões em mundo aberto com 3 frutas companheiras",
-    "Partida de meia hora, com fuga de helicóptero",
-    "Quem cai se arrasta e pode ser levantado pela equipe",
-    "Loja com 9 armas, compradas com as moedas da partida",
-    "Opção de tiro automático"
+    "Menu, loja e inventário novos",
+    "Pepino, a fruta médica",
+    "10 trajes para as frutas",
+    "9 armas e 5 espaços de arma",
+    "O dia vira noite durante a partida",
+    "17 patentes para subir"
    ],
    "certificado": "fd76175f9adfe7ef47388477cfd93f4ea9d4a53ab102547ff8c655d6855a5aee"
   },
@@ -123,6 +124,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "starbloom-invasion",
+   "titulo": "Alien Invasion 0.6.0 no ar",
+   "texto": "Chegou o Pepino, a fruta médica! Tem 10 trajes, 9 armas, 17 patentes e o dia agora vira noite. Menu, loja e inventário estão de cara nova.",
+   "data": "01/01/2027",
+   "imagem": "capa-starbloom-invasion"
+  },
   {
    "jogo": "starbloom-invasion",
    "titulo": "Alien Invasion chegou",
