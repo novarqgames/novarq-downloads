@@ -6,18 +6,17 @@
    "nome": "Ocean Hunter",
    "desc": "Pesque, explore, evolua!",
    "pacote": "com.oceanhunter.game",
-   "versao": "0.35.1",
-   "codigo": 37,
-   "tam": 1018640365,
-   "sha256": "9abb4b5ff2a977362f246f14496b4d7f85fe794d822fa7f7ea2abb2477b651aa",
+   "versao": "0.36.0",
+   "codigo": 38,
+   "tam": 33772889,
+   "sha256": "875a3a038ce2deef6d80816b7e42256c616ff1e816a27a1d9a43f442c408e5de",
    "fontes": [
-    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.35.1/OceanHunter.apk"
+    "https://github.com/novarqgames/novarq-downloads/releases/download/oceanhunter-0.36.0/OceanHunter.apk"
    ],
    "novidades": [
-    "Mapa de Gansbaai mais leve",
-    "O jogo se ajusta mais sozinho quando o celular fica lento",
-    "Bem menos água aparecendo dentro da canoa",
-    "Ainda não conhece Gansbaai? São 20 peixes, com o tubarão-branco, e três lugares secretos"
+    "Instalação bem mais leve: o resto baixa dentro do jogo",
+    "Cada mapa baixa quando você escolhe",
+    "Botão para comprar diamantes por Pix"
    ],
    "contaNaLoja": 32,
    "certificado": "4c5ef7f6691e7f3ae8d678f9e545a88ae5ae7b192d99d7efaa045ceb39f5c818"
@@ -121,6 +120,13 @@
   }
  ],
  "noticias": [
+  {
+   "jogo": "oceanhunter",
+   "titulo": "Ocean Hunter 0.36.0 no ar",
+   "texto": "O jogo ficou bem mais leve para instalar. Na primeira vez ele baixa o começo, e cada mapa novo baixa quando você escolhe. A loja ganhou o botão para comprar diamantes por Pix.",
+   "data": "02/01/2027",
+   "imagem": "noticia-oceanhunter"
+  },
   {
    "jogo": "gorewave",
    "titulo": "Gorewave 0.7.0: novos heróis",
